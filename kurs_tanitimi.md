@@ -1,4 +1,4 @@
-##  Online Gömülü Linux Sistemleri - Geliştirme ve Programlama Kursu (Yapay Zeka Destekli) - 28 Aralık 2026
+##  Online Gömülü Linux Sistemleri - Geliştirme ve Programlama Kursu (Yapay Zeka Destekli) - 1 Mart 2027
 
 ## Kursun Genel Tanıtımı
 
